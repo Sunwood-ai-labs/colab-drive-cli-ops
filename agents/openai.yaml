@@ -1,0 +1,4 @@
+interface:
+  display_name: "Colab Drive CLI Ops"
+  short_description: "WindowsからColab DriveをCLI運用"
+  default_prompt: "Use $colab-drive-cli-ops to bootstrap, verify, and operate a browserless Colab Drive workflow on Windows."

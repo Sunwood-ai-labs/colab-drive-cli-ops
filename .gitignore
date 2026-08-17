@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+token.json
+rclone.conf
+*.token
+*.secret
+client_secret*.json
+*credentials*.json
+*.mp4
+*.log
+colab-drive-artifacts/
+generated/
+artifacts/
+.venv/
+__pycache__/
